@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex Main Store</title>
+<style>
+body{margin:0;font-family:Arial;background:black;color:white}
+/* Splash */
+#splash{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#splash h1{color:#00eaff;font-size:44px;animation:glow 1.5s infinite alternate;margin-bottom:10px}
+#splash p{font-size:16px;color:#ccc}
+@keyframes glow{from{text-shadow:0 0 10px #00eaff}to{text-shadow:0 0 40px #00eaff}}
+
+/* Buttons */
+button{background:linear-gradient(135deg,#00eaff,#005eff);border:none;color:white;padding:12px 20px;border-radius:24px;font-size:16px;cursor:pointer;margin:5px}
+
+/* Containers */
+.hidden{display:none}
+.container{padding:15px}
+.card{background:#050b14;margin:12px 0;padding:18px;border-radius:18px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 0 20px rgba(0,234,255,.4);font-size:18px}
+h2{color:#00eaff;margin-top:20px}
+
+/* Inputs */
+input{width:100%;padding:12px;margin:10px 0;border-radius:12px;border:none;font-size:16px}
+
+/* Bank */
+.bank{background:#050b14;padding:15px;border-radius:16px;margin-top:15px;font-size:16px;line-height:1.6}
+</style>
+</head>
+<body>
+
+<!-- Splash -->
+<div id="splash">
+<h1>Apex Main Store</h1>
+<p>ලියාපදිංචි කරන ලද ආයතනයක Web පිටුවකි 🇱🇰</p>
+<button onclick="enterCustomer()">I’m Customer</button>
+<button onclick="enterAdmin()">Admin Login</button>
+</div>
+
+<!-- Customer Interface -->
+<div id="customer" class="hidden container">
+<h2>📱 Welcome to Apex Main Store</h2>
+
+<!-- iPhone Sections Example -->
+<div id="iphone5">
+<h2>📱 iPhone 5 Series</h2>
+<div class="card">iPhone 5 - Rs.4000 <button onclick="openOrder('iPhone 5')">Order</button></div>
+<div class="card">iPhone 5C - Rs.4500 <button onclick="openOrder('iPhone 5C')">Order</button></div>
+<div class="card">iPhone 5S - Rs.5000 <button onclick="openOrder('iPhone 5S')">Order</button></div>
+</div>
+
+<div id="iphone6">
+<h2>📱 iPhone 6 Series</h2>
+<div class="card">iPhone 6 - Rs.6000 <button onclick="openOrder('iPhone 6')">Order</button></div>
+<div class="card">iPhone 6 Plus - Rs.7000 <button onclick="openOrder('iPhone 6 Plus')">Order</button></div>
+<div class="card">iPhone 6S - Rs.6500 <button onclick="openOrder('iPhone 6S')">Order</button></div>
+<div class="card">iPhone 6S Plus - Rs.7500 <button onclick="openOrder('iPhone 6S Plus')">Order</button></div>
+</div>
+
+<div id="iphone7">
+<h2>📱 iPhone 7 Series</h2>
+<div class="card">iPhone 7 - Rs.8000 <button onclick="openOrder('iPhone 7')">Order</button></div>
+<div class="card">iPhone 7 Plus - Rs.16000 <button onclick="openOrder('iPhone 7 Plus')">Order</button></div>
+</div>
+
+<div id="iphone8">
+<h2>📱 iPhone 8 Series</h2>
+<div class="card">iPhone 8 - Rs.14000 <button onclick="openOrder('iPhone 8')">Order</button></div>
+<div class="card">iPhone 8 Plus - Rs.20000 <button onclick="openOrder('iPhone 8 Plus')">Order</button></div>
+</div>
+
+<div id="iphonex">
+<h2>📱 iPhone X Series</h2>
+<div class="card">iPhone X - Rs.30000 <button onclick="openOrder('iPhone X')">Order</button></div>
+<div class="card">iPhone XR - Rs.34000 <button onclick="openOrder('iPhone XR')">Order</button></div>
+<div class="card">iPhone XS - Rs.36000 <button onclick="openOrder('iPhone XS')">Order</button></div>
+<div class="card">iPhone XS Max - Rs.40000 <button onclick="openOrder('iPhone XS Max')">Order</button></div>
+</div>
+
+<div id="iphone11">
+<h2>📱 iPhone 11 Series</h2>
+<div class="card">iPhone 11 - Rs.36000 <button onclick="openOrder('iPhone 11')">Order</button></div>
+<div class="card">iPhone 11 Pro - Rs.44000 <button onclick="openOrder('iPhone 11 Pro')">Order</button></div>
+<div class="card">iPhone 11 Pro Max - Rs.52000 <button onclick="openOrder('iPhone 11 Pro Max')">Order</button></div>
+</div>
+
+<div id="iphone12">
+<h2>📱 iPhone 12 Series</h2>
+<div class="card">iPhone 12 mini - Rs.55000 <button onclick="openOrder('iPhone 12 mini')">Order</button></div>
+<div class="card">iPhone 12 - Rs.60000 <button onclick="openOrder('iPhone 12')">Order</button></div>
+<div class="card">iPhone 12 Pro - Rs.67000 <button onclick="openOrder('iPhone 12 Pro')">Order</button></div>
+<div class="card">iPhone 12 Pro Max - Rs.70000 <button onclick="openOrder('iPhone 12 Pro Max')">Order</button></div>
+</div>
+
+<div id="iphone13">
+<h2>📱 iPhone 13 Series</h2>
+<div class="card">iPhone 13 mini - Rs.72000 <button onclick="openOrder('iPhone 13 mini')">Order</button></div>
+<div class="card">iPhone 13 - Rs.77000 <button onclick="openOrder('iPhone 13')">Order</button></div>
+<div class="card">iPhone 13 Pro - Rs.82000 <button onclick="openOrder('iPhone 13 Pro')">Order</button></div>
+<div class="card">iPhone 13 Pro Max - Rs.92000 <button onclick="openOrder('iPhone 13 Pro Max')">Order</button></div>
+</div>
+
+<div id="iphone14">
+<h2>📱 iPhone 14 Series</h2>
+<div class="card">iPhone 14 - Rs.110000 <button onclick="openOrder('iPhone 14')">Order</button></div>
+<div class="card">iPhone 14 Plus - Rs.120000 <button onclick="openOrder('iPhone 14 Plus')">Order</button></div>
+<div class="card">iPhone 14 Pro - Rs.134000 <button onclick="openOrder('iPhone 14 Pro')">Order</button></div>
+<div class="card">iPhone 14 Pro Max - Rs.150000 <button onclick="openOrder('iPhone 14 Pro Max')">Order</button></div>
+</div>
+
+<div id="iphone15">
+<h2>📱 iPhone 15 Series</h2>
+<div class="card">iPhone 15 - Rs.160000 <button onclick="openOrder('iPhone 15')">Order</button></div>
+<div class="card">iPhone 15 Plus - Rs.170000 <button onclick="openOrder('iPhone 15 Plus')">Order</button></div>
+<div class="card">iPhone 15 Pro - Rs.180000 <button onclick="openOrder('iPhone 15 Pro')">Order</button></div>
+<div class="card">iPhone 15 Pro Max - Rs.188000 <button onclick="openOrder('iPhone 15 Pro Max')">Order</button></div>
+</div>
+
+</div>
+
+<!-- Order Page -->
+<div id="orderPage" class="hidden container">
+<h2 style="color:#00eaff;font-size:26px">📝 Order Details</h2>
+<p id="phoneName" style="font-size:20px"></p>
+<input id="name" placeholder="සම්පූර්ණ නම">
+<input id="address" placeholder="ලිපිනය">
+<input id="phone" placeholder="දුරකථන අංකය">
+<input id="town" placeholder="ලගම Town එක">
+
+<div class="bank">
+<b>🏦 Bank Payment Only</b><br>
+119020232107<br>
+Branch - Wirakatiya<br>
+Name - devi d.i.<br>
+HNB BANK<br>
+<b>Send receipt after payment</b>
+</div>
+
+<button onclick="sendOrder()" style="margin-top:15px">Send Confirm Order Details</button>
+</div>
+
+<!-- Admin Login -->
+<div id="adminLogin" class="hidden container">
+<h2 style="color:#00eaff">Admin Login</h2>
+<input id="adminUser" placeholder="Email or Phone">
+<input id="adminPass" placeholder="Password" type="password">
+<button onclick="checkAdmin()">Login</button>
+</div>
+
+<!-- Admin Panel -->
+<div id="adminPanel" class="hidden container">
+<h2 style="color:#00eaff">Admin Panel</h2>
+<button onclick="addPhone()">Add New Phone</button>
+</div>
+
+<script>
+function enterCustomer(){
+  document.getElementById('splash').style.display='none';
+  document.getElementById('customer').style.display='block';
+}
+function enterAdmin(){
+  document.getElementById('splash').style.display='none';
+  document.getElementById('adminLogin').style.display='block';
+}
+function openOrder(phone){
+  document.getElementById('customer').style.display='none';
+  document.getElementById('orderPage').style.display='block';
+  document.getElementById('phoneName').innerText='📱 '+phone;
+}
+function sendOrder(){
+  const msg=`Order Phone: ${document.getElementById('phoneName').innerText}%0AName: ${document.getElementById('name').value}%0AAddress: ${document.getElementById('address').value}%0APhone: ${document.getElementById('phone').value}%0ATown: ${document.getElementById('town').value}`;
+  window.location.href='https://wa.me/94720807027?text='+msg;
+}
+function checkAdmin(){
+  const user=document.getElementById('adminUser').value;
+  const pass=document.getElementById('adminPass').value;
+  if((user==='0720807027' || user==='admin@example.com') && pass==='278709'){
+    document.getElementById('adminLogin').style.display='none';
+    document.getElementById('adminPanel').style.display='block';
+    alert('Login successful!');
+  } else { alert('Invalid credentials'); }
+}
+function addPhone(){
+  let name=prompt('Enter phone name');
+  let price=prompt('Enter price');
+  let section=prompt('Enter section id (e.g., iphone5, iphone6, iphone15)');
+  if(name && price && section){
+    const container=document.getElementById(section);
+    const div=document.createElement('div');
+    div.className='card';
+    div.innerHTML=`${name} - Rs.${price} <button onclick="openOrder('${name}')">Order</button>`;
+    container.appendChild(div);
+  }
+}
+</script>
+
+</body>
+</html>
